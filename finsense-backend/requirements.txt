@@ -1,0 +1,41 @@
+fastapi[all]
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+psycopg2-binary
+bcrypt==3.2.0
+passlib[bcrypt]
+python-dotenv
+pydantic
+python-jose
+openai
+pydantic-settings
+
+# Document RAG system dependencies
+pgvector==0.2.4
+python-docx==1.1.0
+docx2txt==0.9
+chardet==5.2.0
+olefile==0.47
+markdown==3.5.1
+striprtf==0.0.26
+beautifulsoup4==4.12.2
+openpyxl==3.1.2
+python-pptx==0.6.23
+pymupdf==1.23.8
+Pillow==10.1.0
+numpy==1.25.2
+pandas==2.1.4
+pytesseract
+opencv-python==4.8.1.78
+python-multipart==0.0.6
+aiofiles==23.2.1
+
+# Local OCR (PaddleOCR)
+paddleocr>=2.7.0
+
+# Local embedding models (BGE for Chinese)
+FlagEmbedding==1.2.10
+sentence-transformers==2.2.2
+torch>=2.0.0
+transformers>=4.35.0
